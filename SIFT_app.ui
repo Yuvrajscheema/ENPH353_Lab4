@@ -40,7 +40,7 @@
      <string>&amp;Enable camera</string>
     </property>
    </widget>
-   <widget class="QLabel" name="t">
+   <widget class="QLabel" name="template_label">
     <property name="geometry">
      <rect>
       <x>80</x>
@@ -59,10 +59,10 @@
     </property>
     <property name="geometry">
      <rect>
-      <x>250</x>
+      <x>550</x>
       <y>109</y>
-      <width>320</width>
-      <height>240</height>
+      <width>640</width>
+      <height>480</height>
      </rect>
     </property>
     <property name="text">
